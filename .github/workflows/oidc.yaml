@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: google-github-actions/auth@v3.0.0
+      - uses: google-github-actions/auth@v3.1.0
         with:
           workload_identity_provider: ${{ secrets.GCP_OIDC_PROVIDER_NAME }}
           service_account: ${{ secrets.GCP_OIDC_SA_EMAIL }}
